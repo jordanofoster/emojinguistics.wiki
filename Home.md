@@ -12,5 +12,5 @@ For stylometry to be even considerable for the purposes of attribution, we note 
 Thus, we make the following assumptions:
 
 - A given adversary is **aware** of a communications channel and is monitoring and interdicting messages in real-time.
-- Messages can be identified as coming from a specific pseudonymous sender, whether the identity is singular or shared.
+- Messages can be identified as coming from a specific endpoint, whether the identity is singular ('pseudonymous') or shared ('anonymous').
 - The adversary knows that the message is encoded using the emojingustics scheme, and has access to the plaintext of said message.
