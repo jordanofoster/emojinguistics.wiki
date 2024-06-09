@@ -22,3 +22,7 @@ Subjects can be defined in three ways; outside of the message via pre-arranged c
 3. 🧑😴🛏 ('a person is sleeping in bed'). 🧑💭💸 (The person is dreaming about money). 🛏🟧 (The bed is orange).
 
 It should additionally be noted that the **explicit definition of a subject *overrides* existing cryptonyms.** Using our previous statements as an example, if we have 🧑 coded as 'John Smith', the second example provided (🧑/🧑😴/🧑😴🛏) does *not* refer to John Smith; our explicit usage of 🧑 *nullifies any coded references for  **that message only.** This obviously exposes that 🧑 is a 'cryptonym' unless otherwise nullified, and so this should be only used if absolutely necessary.
+
+## Objective Measurements
+
+Where an objective measurement is required that cannot be adequately conveyed by use of emoji - for example, someone being 6'3'' instead of 'very tall' -  typical characters can be used as a form of 'comment', in squared brackets `[]`. For example, we might use 🧑📏[6'3''] to say "[this person] is 6'3''".
