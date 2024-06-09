@@ -13,4 +13,4 @@ Thus, we make the following assumptions:
 
 - A given adversary is **aware** of a communications channel and is monitoring and interdicting messages in real-time.
 - Messages can be identified as coming from a specific endpoint, whether the identity is singular ('pseudonymous') or shared ('anonymous').
-- The adversary knows that the message is encoded using the emojingustics scheme, and has access to the plaintext of said message.
+- The adversary knows that the message is encoded using the emojingustics scheme and has access to this encoded 'plaintext'.
