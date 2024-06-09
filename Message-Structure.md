@@ -1,0 +1,22 @@
+The emojinguistics scheme makes the assumption that chosen emojis are *not* interpreted literally by default. For example, 🥪 does not necessarily represent 'a sandwich'. This allows for use of pictographic cryptonyms and codewords without explicitly showing an eavesdropper that coded language is being used.
+
+## Stating events
+
+Emojinguistics messages are built upon the idea that a singular emoji represents a subject, and that a combination of emojis represents a turn of phrase. 
+
+A triplet of emojis represents a basic sentence structure in the form of a subject, verb and object in an order that is typical of the decoded language. For example, 🧑🔓🚪 (SOV),  🧑🚪🔓 (SVO), 🔓🧑🚪 (VSO), 🔓🚪🧑 (VOS), 🚪🔓🧑 (OVS) and 🚪🧑🔓 (OSV) could all be valid representations of 'someone unlocked the door.'
+
+What order is used depends on the communicating parties, but the decision is a balance of legibility and security; we recommend **Subject-Object-Verb or Subject-Verb-Object ordering due to the commonality of use in natural languages** - other orders are uncommon enough to be strong profiling indicators.
+
+## Describing Subjects/Topics of an event
+
+The constituent emojis within a triplet statement can be described in subsequent topic-comment tuples, or topic-subject-comment triplets. For example, we might say 🧑🔑 ('the person had a key') or 🚪🔒💪 ('the door's lock was strong'). For a topic-subject-comment triplet or topic-comment tuple to make sense, two rules must be followed:
+
+1. The descriptive tuple or triplet must be written **after** a subject has been defined.
+2. Once an subject has been defined (an emoji has been used as a subject or object for the first time), all future descriptive statements that include that emoji as a topic are **explicitly referring to that subject.**
+
+Subjects can be defined in three ways; outside of the message via pre-arranged codes, independently as a single emoji, or through their use in a non-descriptive statement. The following would all be valid sentences on this basis:
+
+1. We know that 🧑 is coded to 'John Smith'. We can say 🧑📏📈 (John's height is increasing).
+2. 🧑 ('a person'). 🧑😴 (the person is sleeping). 🧑😴🛏 (The person is sleeping in bed).
+3. 🧑😴🛏 ('a person is sleeping in bed'). 🧑💭💸 (The person is dreaming about money). 🛏🟧 (The bed is orange).
