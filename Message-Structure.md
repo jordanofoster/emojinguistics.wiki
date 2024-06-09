@@ -10,9 +10,9 @@ What order is used depends on the communicating parties, but the decision is a b
 
 ## Describing Subjects/Topics of an event
 
-The constituent emojis within a triplet statement can be described in subsequent topic-comment tuples, or topic-subject-comment triplets. For example, we might say 🧑🔑 ('the person had a key') or 🚪🔒💪 ('the door's lock was strong'). For a topic-subject-comment triplet or topic-comment tuple to make sense, two rules must be followed:
+The constituent emojis within an event statement can be described in subsequent topic-comment pairs, or topic-subject-comment triples. For example, we might say 🧑🔑 ('the person had a key') or 🚪🔒💪 ('the door's lock was strong'). For a topic-subject-comment triple or topic-comment pair to make sense, two rules must be followed:
 
-1. The descriptive tuple or triplet must be written **after** a subject has been defined.
+1. The descriptive pair or triple must be written **after** a subject has been defined.
 2. Once an subject has been defined (an emoji has been used as a subject or object for the first time), all future descriptive statements that include that emoji as a topic are **explicitly referring to that subject.**
 
 Subjects can be defined in three ways; outside of the message via pre-arranged codes, independently as a single emoji, or through their use in a non-descriptive statement. The following would all be valid sentences on this basis:
@@ -20,3 +20,5 @@ Subjects can be defined in three ways; outside of the message via pre-arranged c
 1. We know that 🧑 is coded to 'John Smith'. We can say 🧑📏📈 (John's height is increasing).
 2. 🧑 ('a person'). 🧑😴 (the person is sleeping). 🧑😴🛏 (The person is sleeping in bed).
 3. 🧑😴🛏 ('a person is sleeping in bed'). 🧑💭💸 (The person is dreaming about money). 🛏🟧 (The bed is orange).
+
+It should additionally be noted that the **explicit definition of a subject *overrides* existing cryptonyms.** Using our previous statements as an example, if we have 🧑 coded as 'John Smith', the second example provided (🧑/🧑😴/🧑😴🛏) does *not* refer to John Smith; our explicit usage of 🧑 *nullifies any coded references for  **that message only.** This obviously exposes that 🧑 is a 'cryptonym' unless otherwise nullified, and so this should be only used if absolutely necessary.
