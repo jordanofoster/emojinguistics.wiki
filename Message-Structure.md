@@ -25,4 +25,4 @@ It should additionally be noted that the **explicit definition of a subject *ove
 
 ## Objective Measurements
 
-Where an objective measurement is required that cannot be adequately conveyed by use of emoji - for example, someone being 6'3'' instead of 'very tall' -  typical characters can be used as a form of 'comment', in squared brackets `[]`. For example, we might use 🧑📏[6'3''] to say "[this person] is 6'3''".
+Where an objective measurement is required that cannot be adequately conveyed by use of emoji - for example, someone being 6'3'' instead of 'very tall' -  typical characters can be used as a form of 'comment', in squared brackets `[]`. For example, we might use 🧑📏[6'3''] to say "[this person]'s height is 6'3''".
