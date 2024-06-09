@@ -4,7 +4,7 @@ The emojinguistics scheme makes the assumption that chosen emojis are *not* inte
 
 Emojinguistics messages are built upon the idea that a singular emoji represents a subject, and that a combination of emojis represents a turn of phrase. 
 
-A triplet of emojis represents a basic sentence structure in the form of a subject, verb and object in an order that is typical of the decoded language. For example, 🧑🔓🚪 (SOV),  🧑🚪🔓 (SVO), 🔓🧑🚪 (VSO), 🔓🚪🧑 (VOS), 🚪🔓🧑 (OVS) and 🚪🧑🔓 (OSV) could all be valid representations of 'someone unlocked the door.'
+A triplet of emojis represents a basic sentence structure in the form of a subject, verb and object in an order that is typical of the decoded language. For example, 🧑🚪🔓 (SOV),  🧑🔓🚪 (SVO), 🔓🧑🚪 (VSO), 🔓🚪🧑 (VOS), 🚪🔓🧑 (OVS) and 🚪🧑🔓 (OSV) could all be valid representations of 'someone unlocked the door.'
 
 What order is used depends on the communicating parties, but the decision is a balance of legibility and security; we recommend **Subject-Object-Verb or Subject-Verb-Object ordering due to the commonality of use in natural languages** - other orders are uncommon enough to be strong profiling indicators.
 
